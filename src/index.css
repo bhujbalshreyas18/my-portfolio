@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Isometra&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-isometra: "Isometra", serif;
+    --font-rubik: "Rubik", serif;
+}
+
+@layer base {
+    html {
+        @apply scroll-smooth;
+    }
+}
+@utility no-scrollbar {
+    &::-webkit-scrollbar {
+        display: none;
+    }
+
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
